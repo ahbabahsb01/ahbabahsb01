@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=40&pause=700&color=A78BFA&center=true&vCenter=true&random=false&width=820&lines=ahbabahsb01-bot;reverse+engineering;IL2CPP+internals;build+the+tool+the+tool+needs" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=40&pause=700&color=A78BFA&center=true&vCenter=true&random=false&width=820&lines=ahbabahsb01-bot;reverse+engineering;IL2CPP+internals;if+it+links%2C+it+leaks;build+the+tool+the+tool+needs" alt="typing" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=ahbabahsb01-bot&style=for-the-badge&color=8B5CF6&label=VISITORS" alt="visitors" />
@@ -16,10 +16,20 @@
 ```console
 $ whoami
   ahbabahsb01-bot -- reverse engineering / IL2CPP / tooling
+  the binary doesn't know it's been read. yet.
+
+$ uptime
+  last patch: 3 days ago -- offsets: already stale
+
 $ cat focus.txt
   closed binaries -> open formats -> reusable tools
+  nothing is opaque, some things are just encrypted
+
 $ ls ~/published
   azurSDK/   IL2CPP SDK generator & metadata dumper
+
+$ history | tail -1
+  ./azursdk --watch ... # the game updated before I finished typing
 ```
 
 ## Featured
