@@ -20,7 +20,22 @@ Software developer interested in **systems programming, low-level development, r
 ## Featured Work
 
 <!-- FEATURED-WORK:START -->
-<p><i>Featured repositories will be populated automatically by GitHub Actions.</i></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/ahbabahsb01/azurSDK">azurSDK</a></h3>
+  <p>IL2CPP SDK generator &amp; metadata dumper for Azur Promilia -- self-calibrating tables, per-build VM decrypt, auto update detection</p>
+  <sub><code>Rust</code> &nbsp; ⭐ 0 &nbsp; 🍴 0<br/>Updated 2026-12-05</sub>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/ahbabahsb01/muvdump">muvdump</a></h3>
+  <p>Pure-Rust IL2CPP auto-dumper + SDK generator for the Muv Luv Girls Garden X (Unity 6000, metadata v31) client: locate the install, verify GameAssembly.dll + global-metadata.dat, and dump...</p>
+  <sub><code>Rust</code> &nbsp; ⭐ 0 &nbsp; 🍴 0<br/>Updated 2026-12-05</sub>
+</td>
+</tr>
+</table>
+
 <!-- FEATURED-WORK:END -->
 
 <sub>Automatically selected from public, non-fork repositories owned by this account. Default ranking: most stars, then forks and recent activity.</sub>
