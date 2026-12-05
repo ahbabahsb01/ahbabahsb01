@@ -37,7 +37,7 @@ Software developer interested in **systems programming, low-level development, r
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ahbabahsb01/ahbabahsb01-bot/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
+<img src="https://raw.githubusercontent.com/ahbabahsb01/ahbabahsb01/output/github-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
 
 </div>
 
