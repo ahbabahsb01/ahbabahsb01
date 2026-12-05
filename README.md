@@ -1,96 +1,185 @@
-<div align="center">
+ <div align="center">
 
-<br />
+<a href="https://github.com/ahbabahsb01">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:00D4FF,100:00FFA3&height=220&section=header&text=ahbabahsb01&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=SYSTEMS%20%2F%20LOW-LEVEL%20%2F%20DEVTOOLS&descAlignY=58&descSize=16" width="100%" />
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=36&duration=3000&pause=1000&color=F0F6FC&center=true&vCenter=true&width=720&lines=ahbabahsb01-bot;systems+%26+developer+tooling;building+fast+tools+in+Rust+%26+C%2B%2B;less+noise%2C+more+shipping" alt="header" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=800&color=00D4FF&center=true&vCenter=true&width=750&lines=Rust+%26+Modern+C%2B%2B+Developer;Building+low-level+tools+%26+CLI+utilities;IL2CPP+%2F+SDK+Generation+%2F+Binary+Research;Automate.+Optimize.+Ship." />
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=ahbabahsb01-bot&style=flat-square&color=30363d&labelColor=161b22&label=VIEWS" alt="views" />
-  <img src="https://img.shields.io/badge/FOCUS-SYSTEMS_%26_CLI-161b22?style=flat-square&labelColor=0d1117&color=30363d" alt="focus" />
-  <img src="https://img.shields.io/badge/CORE-RUST_%C2%B7_C%2B%2B_%C2%B7_PYTHON-161b22?style=flat-square&labelColor=0d1117&color=30363d" alt="core" />
-</p>
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=ahbabahsb01&style=for-the-badge&color=7F00FF&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/github/followers/ahbabahsb01?style=for-the-badge&color=00D4FF&labelColor=111827&logo=github&label=FOLLOWERS" />
+<img src="https://img.shields.io/badge/STATUS-BUILDING-00FFA3?style=for-the-badge&labelColor=111827" />
 
 </div>
 
-<br />
+---
+
+## 👾 About Me
+
+```rust
+struct Developer {
+    username: &'static str,
+    interests: &'static [&'static str],
+    languages: &'static [&'static str],
+    focus: &'static str,
+}
+
+fn main() {
+    let me = Developer {
+        username: "ahbabahsb01",
+        interests: &[
+            "Systems Programming",
+            "Reverse Engineering",
+            "Developer Tooling",
+            "Automation",
+        ],
+        languages: &["Rust", "C++", "C", "Python"],
+        focus: "Building things that just work.",
+    };
+}
+```
+
+I'm a software developer interested in systems programming, low-level development, reverse engineering, and developer tooling.
+
+I enjoy building lightweight utilities, exploring binary structures, automating repetitive workflows, and creating tools that prioritize performance over unnecessary complexity.
+
+> **Less noise. More engineering. More shipping.**
+
+## ⚡ What I'm Working On
 
 <table>
 <tr>
-<td width="54%" valign="top">
+<td width="50%" valign="top">
 
-### About
+### 🦀 Systems & Tooling
 
-Software developer focused on systems programming, CLI utilities, and developer tooling. Mostly working with **Rust**, **C++**, and **Python** to build lightweight, zero-bloat tools that automate repetitive workflows.
+- High-performance CLI utilities
+- Rust and modern C++
+- Binary parsing and analysis
+- Automation workflows
+- Dependency-light software
 
 </td>
-<td width="46%" valign="top">
+<td width="50%" valign="top">
 
-### Current Focus
+### 🔬 Research & Development
 
-- **Building** — [`azurSDK`](https://github.com/ahbabahsb01-bot/azurSDK), an automated SDK & header generator
-- **Writing** — High-performance CLI tools in Rust & modern C++
-- **Environment** — Dual-boot workflow across Windows & Linux
+- IL2CPP metadata analysis
+- SDK and header generation
+- Game binary research
+- Build fingerprinting
+- Cross-platform development
 
 </td>
 </tr>
 </table>
 
-<br />
-
-### Featured Project
-
-<table>
-<tr>
-<td width="48%" align="center" valign="middle">
-  <a href="https://github.com/ahbabahsb01-bot/azurSDK">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahbabahsb01-bot&repo=azurSDK&bg_color=161b22&border_color=30363d&title_color=f0f6fc&icon_color=8b949e&text_color=8b949e" alt="azurSDK" />
-  </a>
-</td>
-<td width="52%" valign="middle">
-
-**azurSDK** — Automated SDK generator and metadata parser.
-
-- Parses structured metadata and outputs clean, ready-to-use C++/Rust headers
-- Designed for speed, minimal dependencies, and repeatable builds across updates
-- Written with a focus on clean architecture and predictable CLI ergonomics
-
-</td>
-</tr>
-</table>
-
-<br />
-
-### Stack & Environment
+## 🚀 Featured Projects
 
 <div align="center">
 
-![Rust](https://img.shields.io/badge/Rust-161b22?style=for-the-badge&logo=rust&logoColor=f0f6fc)
-![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=for-the-badge&logo=cplusplus&logoColor=f0f6fc)
-![C](https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=f0f6fc)
-![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=f0f6fc)
-<br />
-![Linux](https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=8b949e)
-![Windows](https://img.shields.io/badge/Windows-161b22?style=for-the-badge&logo=windows&logoColor=8b949e)
-![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=8b949e)
-![VS Code](https://img.shields.io/badge/VS_Code-161b22?style=for-the-badge&logo=visualstudiocode&logoColor=8b949e)
+<a href="https://github.com/ahbabahsb01/muvdump">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahbabahsb01&repo=muvdump&theme=tokyonight&hide_border=true" width="48%" />
+</a>
+<a href="https://github.com/ahbabahsb01/azurSDK">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahbabahsb01&repo=azurSDK&theme=tokyonight&hide_border=true" width="48%" />
+</a>
 
 </div>
 
-<br />
+### 🧩 muvdump
 
-### Activity & Metrics
+[![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust)](https://www.rust-lang.org/)
+[![IL2CPP](https://img.shields.io/badge/IL2CPP-7F00FF?style=flat-square)](https://github.com/ahbabahsb01/muvdump)
+
+Pure Rust IL2CPP auto-dumper and SDK generator.
+
+- Metadata parsing and validation
+- Automatic game installation detection
+- SDK generation and schema exports
+- Build comparison and update monitoring
+- Reverse-engineering research utilities
+
+[View Repository →](https://github.com/ahbabahsb01/muvdump)
+
+### 🛠️ azurSDK
+
+[![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust)](https://www.rust-lang.org/)
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus)](https://github.com/ahbabahsb01/azurSDK)
+
+IL2CPP SDK generator and metadata dumper for Azur Promilia.
+
+- Self-calibrating metadata tables
+- Per-build VM decryption
+- C++ header generation
+- Automatic update detection
+- Lightweight CLI workbench
+
+[View Repository →](https://github.com/ahbabahsb01/azurSDK)
+
+## 💻 Tech Stack
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ahbabahsb01-bot&show_icons=true&bg_color=161b22&border_color=30363d&title_color=f0f6fc&icon_color=8b949e&text_color=8b949e" height="168" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahbabahsb01-bot&layout=compact&bg_color=161b22&border_color=30363d&title_color=f0f6fc&text_color=8b949e&langs_count=6" height="168" alt="langs" />
+### Languages
 
-<br /><br />
+<img src="https://skillicons.dev/icons?i=rust,cpp,c,python&theme=dark" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahbabahsb01-bot&bg_color=161b22&color=8b949e&line=f0f6fc&point=ffffff&area=true&area_color=30363d&hide_border=true" width="100%" alt="activity" />
+### Environment & Tools
 
-<br />
+<img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode,vim&theme=dark" />
 
-<img src="https://raw.githubusercontent.com/ahbabahsb01-bot/ahbabahsb01-bot/output/github-snake-dark.svg" width="100%" alt="snake" />
+</div>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ahbabahsb01&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahbabahsb01&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=ahbabahsb01&theme=tokyonight&hide_border=true" width="70%" />
+
+</div>
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahbabahsb01&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" />
+
+</div>
+
+## 🏆 Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=ahbabahsb01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" />
+
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ahbabahsb01/ahbabahsb01/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+
+</div>
+
+---
+
+<div align="center">
+
+### <code>while (alive) { build(); learn(); repeat(); }</code>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFA3,50:00D4FF,100:7F00FF&height=120&section=footer" width="100%" />
+
+**Thanks for stopping by!**
+
+<sub>Built with curiosity, caffeine, and a little bit of Rust. 🦀</sub>
 
 </div>
