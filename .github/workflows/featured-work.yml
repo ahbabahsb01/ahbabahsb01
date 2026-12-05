@@ -1,0 +1,77 @@
+name: Refresh Featured Work
+
+on:
+  schedule:
+    # Every Monday at 09:17 WIB (02:17 UTC)
+    - cron: "17 2 * * 1"
+  workflow_dispatch:
+    inputs:
+      sort:
+        description: "How to rank repositories"
+        required: true
+        type: choice
+        default: stars
+        options:
+          - stars
+          - forks
+          - updated
+          - created
+      limit:
+        description: "Number of projects to display (1-12)"
+        required: true
+        default: "4"
+        type: string
+      min_stars:
+        description: "Minimum stars"
+        required: true
+        default: "0"
+        type: string
+      languages:
+        description: "Optional language filter, comma-separated (e.g. Rust,C++)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: featured-work
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Refresh Featured Work
+        env:
+          GITHUB_USERNAME: ahbabahsb01
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FEATURED_SORT: ${{ github.event.inputs.sort || 'stars' }}
+          FEATURED_LIMIT: ${{ github.event.inputs.limit || '4' }}
+          FEATURED_MIN_STARS: ${{ github.event.inputs.min_stars || '0' }}
+          FEATURED_LANGUAGES: ${{ github.event.inputs.languages || '' }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python scripts/update_featured.py
+
+      - name: Commit updated README
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Featured Work is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: refresh featured work"
+          git push
